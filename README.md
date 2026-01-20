@@ -1,23 +1,44 @@
-# MINI-BANK AUTOMATION PROJECT
+*////MINI-BANK AUTOMATION PROJECT////*
 
-This repository demonstrates functional UI automation using Playwright, JavaScript (ES6), and the Page Object Model (POM) design pattern. 
-It simulates the testing of core banking workflows including landing, login, dashboard validation, and account access.
+**Fintech UI Automation | Playwright + JavaScript**
+
+This project demonstrates functional UI automation for a simulated fintech web application using Playwright, JavaScript (ES6), and the Page Object Model (POM) to support scalable and maintainable test design.
+
+The automation focuses on validating critical user workflows including landing page navigation, secure login, dashboard access, and account overview functionality.
+
+-----------------------------------------------------------------------
+
+**USER SCENARIO**
+
+A customer logs into an online banking application to view account details and recent activity.
+The application must provide reliable navigation, accurate data display, and consistent performance on every login.
 
 
+------------------------------------------------------------------------
 
-## User Story
+**TESTING APPROACH**
 
-As a customer of the My World Bank web app, I need to securely log in, view my account overview, and check my recent transactions. 
-I expect fast performance, reliable navigation, and assurance that my account details are correct every time I sign in.
+Automation targets high-value, repeatable workflows that are stable, independent, and suitable for continuous integration pipelines.
 
----
+These tests were selected as candidates for smoke and regression coverage due to their low execution risk and high impact on user experience and business confidence.
 
-## Project Overview
+Manual testing was used to identify risk areas and validate exploratory scenarios, while automation supports faster, repeatable validation of core functionality across releases.
+
+--------------------------------------------------------------------------
+
+**QUALITY CONSIDERATIONS**
+
+This project shows how targeted automation supports reliable releases by focusing on workflows that matter most to the business, while complementing exploratory and integration testing.
+
+
+**TOOLS AND FRAMEWORK**
+
 
 | Category              | Tools/Tech Stack                                            |
 |-----------------------|-------------------------------------------------------------|
 | Language              | JavaScript (ES6), Node.js                                   |
-| Framework             | Playwright Test Runner                                      |
+| Tech Framework        | REACT                                                       |
+| Testing Framework     | Playwright Test Runner                                      |
 | Design Pattern        | Page Object Model (POM)                                     |
 | Locators Used         | getByRole, getByText,getByLabel, CSS Selectors & XPath      |
 | Features              | Parallel Execution, Web-First Assertions, Trace Viewer      |
